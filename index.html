@@ -29,10 +29,10 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
-  <!-- Inter Font -->
+  <!-- Inter & Pixel Fonts (VT323 / Press Start 2P for Hello Kitty Theme) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 
   <style>
     body {
@@ -74,6 +74,90 @@
       --bubble-other-text: #f8fafc;
       --border-color: #334155;
       --pattern-overlay: none;
+    }
+
+    /* Hello Kitty Pastel Pink, Blue & Yellow Pixel Theme */
+    :root[data-theme="hellokitty"] {
+      --bg-gradient: linear-gradient(135deg, #ffd6e7 0%, #ffeaf2 50%, #bae6fd 100%);
+      --sidebar-bg: rgba(255, 240, 246, 0.96);
+      --chat-bg: #ffe4ef;
+      --card-bg: #fff5f9;
+      --text-main: #4a152c;
+      --text-muted: #9d4edd;
+      --brand-primary: #ff69b4;
+      --brand-hover: #ff1493;
+      --bubble-me: linear-gradient(135deg, #ff7eb9 0%, #7dd3fc 100%);
+      --bubble-me-text: #3b0d22;
+      --bubble-other: #fef08a;
+      --bubble-other-text: #4a152c;
+      --border-color: #7dd3fc;
+      --pattern-overlay: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg opacity='0.32' transform='translate(12, 12) scale(0.55)'%3E%3Cpath d='M35 45 L25 15 L58 32 Q80 26 102 32 L135 15 L125 45 Q148 68 142 98 Q134 128 80 128 Q26 128 18 98 Q12 68 35 45 Z' fill='%23ffffff' stroke='%234a2511' stroke-width='7' stroke-linejoin='round'/%3E%3Cg transform='translate(106, 28) rotate(22)'%3E%3Cellipse cx='-16' cy='0' rx='16' ry='12' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3Cellipse cx='16' cy='0' rx='16' ry='12' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3Ccircle cx='0' cy='0' r='9' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3C/g%3E%3Cellipse cx='54' cy='78' rx='5.5' ry='8' fill='%234a2511'/%3E%3Cellipse cx='106' cy='78' rx='5.5' ry='8' fill='%234a2511'/%3E%3Cellipse cx='80' cy='92' rx='8' ry='5.5' fill='%23facc15' stroke='%234a2511' stroke-width='5'/%3E%3Cpath d='M8 74 L28 78 M5 90 L26 90 M10 105 L29 101' stroke='%234a2511' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M152 74 L132 78 M155 90 L134 90 M150 105 L131 101' stroke='%234a2511' stroke-width='6' stroke-linecap='round'/%3E%3Cg transform='translate(28, 114)'%3E%3Cpath d='M-12 0 L-18 -20 A6 6 0 0 1 -6 -24 L0 -6 L6 -24 A6 6 0 0 1 18 -20 L12 0 Q18 14 0 18 Q-18 14 -12 0 Z' fill='%23ffffff' stroke='%234a2511' stroke-width='6' stroke-linejoin='round'/%3E%3C/g%3E%3C/g%3E%3Cg opacity='0.26' transform='translate(85, 82) scale(0.45) rotate(-12)'%3E%3Cpath d='M35 45 L25 15 L58 32 Q80 26 102 32 L135 15 L125 45 Q148 68 142 98 Q134 128 80 128 Q26 128 18 98 Q12 68 35 45 Z' fill='%23ffffff' stroke='%234a2511' stroke-width='7' stroke-linejoin='round'/%3E%3Cg transform='translate(106, 28) rotate(22)'%3E%3Cellipse cx='-16' cy='0' rx='16' ry='12' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3Cellipse cx='16' cy='0' rx='16' ry='12' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3Ccircle cx='0' cy='0' r='9' fill='%23ff85c0' stroke='%234a2511' stroke-width='6'/%3E%3C/g%3E%3Cellipse cx='54' cy='78' rx='5.5' ry='8' fill='%234a2511'/%3E%3Cellipse cx='106' cy='78' rx='5.5' ry='8' fill='%234a2511'/%3E%3Cellipse cx='80' cy='92' rx='8' ry='5.5' fill='%23facc15' stroke='%234a2511' stroke-width='5'/%3E%3Cpath d='M8 74 L28 78 M5 90 L26 90 M10 105 L29 101' stroke='%234a2511' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M152 74 L132 78 M155 90 L134 90 M150 105 L131 101' stroke='%234a2511' stroke-width='6' stroke-linecap='round'/%3E%3Cg transform='translate(28, 114)'%3E%3Cpath d='M-12 0 L-18 -20 A6 6 0 0 1 -6 -24 L0 -6 L6 -24 A6 6 0 0 1 18 -20 L12 0 Q18 14 0 18 Q-18 14 -12 0 Z' fill='%23ffffff' stroke='%234a2511' stroke-width='6' stroke-linejoin='round'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Pixelated Layout & Typography Rules specifically for Hello Kitty Theme */
+    :root[data-theme="hellokitty"] body {
+      font-family: 'VT323', monospace !important;
+      font-size: 18px !important;
+      letter-spacing: 0.4px;
+    }
+
+    :root[data-theme="hellokitty"] h1,
+    :root[data-theme="hellokitty"] h2,
+    :root[data-theme="hellokitty"] h3,
+    :root[data-theme="hellokitty"] h4 {
+      font-family: 'Press Start 2P', cursive !important;
+      font-size: 11px !important;
+      line-height: 1.5 !important;
+    }
+
+    :root[data-theme="hellokitty"] aside {
+      border-right: 4px solid #7dd3fc !important;
+    }
+
+    :root[data-theme="hellokitty"] .theme-card {
+      border: 3px solid #7dd3fc !important;
+      border-radius: 4px !important;
+      box-shadow: 4px 4px 0px #facc15 !important;
+    }
+
+    :root[data-theme="hellokitty"] button,
+    :root[data-theme="hellokitty"] input {
+      border-radius: 4px !important;
+      font-family: 'VT323', monospace !important;
+      font-size: 16px !important;
+    }
+
+    :root[data-theme="hellokitty"] input {
+      background-color: #ffffff !important;
+      color: #4a152c !important;
+      border: 2px solid #7dd3fc !important;
+    }
+
+    :root[data-theme="hellokitty"] .theme-brand-bg {
+      background: #ff69b4 !important;
+      color: #ffffff !important;
+      border: 2px solid #facc15 !important;
+      box-shadow: 3px 3px 0px #38bdf8 !important;
+    }
+
+    :root[data-theme="hellokitty"] .theme-brand-bg:hover {
+      background: #ff1493 !important;
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0px #38bdf8 !important;
+    }
+
+    :root[data-theme="hellokitty"] .theme-bubble-me {
+      border-radius: 4px !important;
+      border: 3px solid #38bdf8 !important;
+      box-shadow: 4px 4px 0px #ff69b4 !important;
+      font-size: 17px !important;
+    }
+
+    :root[data-theme="hellokitty"] .theme-bubble-other {
+      border-radius: 4px !important;
+      border: 3px solid #ff69b4 !important;
+      box-shadow: 4px 4px 0px #7dd3fc !important;
+      font-size: 17px !important;
     }
 
     /* Holiday & Event Themes with Restored Emojis */
@@ -787,7 +871,7 @@
               <button onclick="insertEmoji('😭')" class="text-xl hover:scale-125 transition">😭</button>
               <button onclick="insertEmoji('🔥')" class="text-xl hover:scale-125 transition">🔥</button>
               <button onclick="insertEmoji('👍')" class="text-xl hover:scale-125 transition">👍</button>
-              <button onclick="insertEmoji('🎉')" class="text-xl hover:scale-125 transition">🎉</button>
+              <button onclick="insertEmoji('🎀')" class="text-xl hover:scale-125 transition">🎀</button>
             </div>
 
             <!-- GIF Picker Popover -->
@@ -973,6 +1057,7 @@
         <p class="text-xs font-semibold mb-2">Select Theme & Gradient</p>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
           <button onclick="setTheme('default')" class="p-2.5 rounded-xl border text-xs font-medium text-center flex items-center justify-center space-x-1.5 hover:scale-102 transition"><span>Default</span></button>
+          <button onclick="setTheme('hellokitty')" class="p-2.5 rounded-xl border border-pink-400 bg-pink-200/30 text-xs font-bold text-center flex items-center justify-center space-x-1.5 hover:scale-102 transition"><span>🎀 Hello Kitty</span></button>
           <button onclick="setTheme('emerald')" class="p-2.5 rounded-xl border text-xs font-medium text-center flex items-center justify-center space-x-1.5 hover:scale-102 transition"><span>Emerald</span></button>
           <button onclick="setTheme('cyberpunk')" class="p-2.5 rounded-xl border text-xs font-medium text-center flex items-center justify-center space-x-1.5 hover:scale-102 transition"><span>⚡ Cyberpunk</span></button>
           <button onclick="setTheme('halloween')" class="p-2.5 rounded-xl border text-xs font-medium text-center flex items-center justify-center space-x-1.5 hover:scale-102 transition"><span>🎃 Halloween</span></button>
@@ -1005,7 +1090,7 @@
         <h4 class="text-xs font-bold uppercase tracking-wider opacity-60 mb-2">Changelog & Creator Credits</h4>
         <div class="bg-black/5 dark:bg-white/5 p-4 rounded-xl text-xs space-y-2 border border-black/10 dark:border-white/10">
           <div class="flex items-center justify-between pb-2 border-b border-black/10 dark:border-white/10">
-            <span class="font-bold text-blue-400">Echo Messenger v3.5.0</span>
+            <span class="font-bold text-blue-400">Echo Messenger v3.6.0</span>
             <span class="text-[10px] opacity-60">Latest Release</span>
           </div>
           <p class="font-semibold text-amber-500 flex items-center space-x-1">
@@ -1013,9 +1098,9 @@
             <span>Created & Developed by: <strong>Caleb Edwards</strong></span>
           </p>
           <ul class="list-disc list-inside opacity-80 space-y-1 pt-1">
+            <li>Added 🎀 Hello Kitty pixel theme with pastel pink, blue & yellow accents.</li>
             <li>Added group name & group profile picture customization.</li>
             <li>Added interactive pings (`@username`, `@everyone`) with notifications.</li>
-            <li>Upgraded school network WebRTC & GIF bypass proxies.</li>
           </ul>
         </div>
       </div>
@@ -1162,26 +1247,31 @@
 
       if (!username || !pass) return;
 
-      const userDocRef = doc(PUBLIC_USERS_COL, username);
-      const snap = await getDoc(userDocRef);
+      try {
+        const userDocRef = doc(PUBLIC_USERS_COL, username);
+        const snap = await getDoc(userDocRef);
 
-      if (!snap.exists()) {
-        showAuthAlert("Username does not exist. Please register.");
-        return;
+        if (!snap.exists()) {
+          showAuthAlert("Username does not exist. Please register.");
+          return;
+        }
+
+        const userData = snap.data();
+        const hashed = await hashString(pass);
+
+        if (userData.passHash !== hashed) {
+          showAuthAlert("Incorrect password.");
+          return;
+        }
+
+        localStorage.setItem('echo_session_user', username);
+        currentUser = userData;
+        setupUserSession();
+        document.getElementById('auth-screen').classList.add('hidden');
+      } catch (err) {
+        console.error("Login error:", err);
+        showAuthAlert("Connection error or database blocked. Check console.");
       }
-
-      const userData = snap.data();
-      const hashed = await hashString(pass);
-
-      if (userData.passHash !== hashed) {
-        showAuthAlert("Incorrect password.");
-        return;
-      }
-
-      localStorage.setItem('echo_session_user', username);
-      currentUser = userData;
-      setupUserSession();
-      document.getElementById('auth-screen').classList.add('hidden');
     };
 
     window.handleRegister = async (e) => {
@@ -1191,31 +1281,36 @@
 
       if (!username || !pass) return;
 
-      const userDocRef = doc(PUBLIC_USERS_COL, username);
-      const snap = await getDoc(userDocRef);
+      try {
+        const userDocRef = doc(PUBLIC_USERS_COL, username);
+        const snap = await getDoc(userDocRef);
 
-      if (snap.exists()) {
-        showAuthAlert("Username is already taken!");
-        return;
+        if (snap.exists()) {
+          showAuthAlert("Username is already taken!");
+          return;
+        }
+
+        const hashed = await hashString(pass);
+        const newUser = {
+          username: username,
+          passHash: hashed,
+          createdAt: Date.now(),
+          privacyApproval: false,
+          friends: [],
+          pinnedChats: [],
+          hiddenChats: [],
+          avatar: ''
+        };
+
+        await setDoc(userDocRef, newUser);
+        localStorage.setItem('echo_session_user', username);
+        currentUser = newUser;
+        setupUserSession();
+        document.getElementById('auth-screen').classList.add('hidden');
+      } catch (err) {
+        console.error("Registration error:", err);
+        showAuthAlert("Registration failed. Database rules may be blocking writes.");
       }
-
-      const hashed = await hashString(pass);
-      const newUser = {
-        username: username,
-        passHash: hashed,
-        createdAt: Date.now(),
-        privacyApproval: false,
-        friends: [],
-        pinnedChats: [],
-        hiddenChats: [],
-        avatar: ''
-      };
-
-      await setDoc(userDocRef, newUser);
-      localStorage.setItem('echo_session_user', username);
-      currentUser = newUser;
-      setupUserSession();
-      document.getElementById('auth-screen').classList.add('hidden');
     };
 
     window.handleLogout = () => {
